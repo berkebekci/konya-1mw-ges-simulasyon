@@ -1,0 +1,7 @@
+{
+  "gain_vs_30": 3.45,
+  "gain_vs_opt": 3.45,
+  "opt_tilt": 30.0,
+  "ceiling_vs_30": 4.89,
+  "timesteps": 300000
+}

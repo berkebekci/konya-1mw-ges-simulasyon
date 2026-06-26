@@ -1,0 +1,17 @@
+# Kişisel / geçici / içsel dosyalar (depoya girmesin)
+_ozet_preview.png
+CLAUDE.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editör
+.vscode/
+.idea/
+
+# Claude Code ayarları + geçici QA dosyaları
+.claude/
+qa_slides/
