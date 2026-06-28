@@ -98,6 +98,7 @@ python konya_pvgis_crossvalidation.py # PVGIS bağımsız doğrulama
 - `pvgis_crossvalidation.png` — PVGIS bağımsız doğrulama karşılaştırması
 - `shading_gcr_sensitivity_v4.png` — gölge bileşenleri vs GCR
 - `Konya_GES_Ozet.pdf` — 1 sayfalık teknik özet (yönetici özeti dahil)
+- `Konya_GES_Tek_Hat_Semasi.pdf` — santralin tek hat şeması (PV → şebeke, SPD korumalı; AutoCAD)
 
 ---
 
